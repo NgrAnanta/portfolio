@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ananta Kusuma — Portfolio</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <style>
+    /* Highlight untuk menu aktif */
+    nav a.active {
+      color: #007bff;
+      font-weight: bold;
+      border-bottom: 2px solid #007bff;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">Ananta Kusuma</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+</header>
+
+<script>
+  const toggleBtn = document.getElementById("theme-toggle");
+  const body = document.body;
+
+  toggleBtn.addEventListener("click", () => {
+    body.classList.toggle("dark-mode");
+    toggleBtn.textContent = body.classList.contains("dark-mode") ? "☀️" : "🌙";
+  });
+</script>
+
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="profile-pic">
+      <img src="pic/pp.jpg" alt="Foto Profil Ananta" />
+    </div>
+    <h1>Hi, saya Ananta 👋</h1>
+    <p>Saya seorang web developer yang suka membuat website sederhana, cepat, dan mudah digunakan.</p>
+    <a href="#projects" class="btn">Lihat Proyek</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am Ananta Kusuma, a beginner web developer focused on creating web-based applications. 
+      I enjoy experimenting with modern web technologies and building simple applications that are useful, 
+      fast, and easy to use. Currently, I am diving deeper into PHP (Laravel) and JavaScript (React), 
+      as well as building real projects as a portfolio.
+    </p>
+  </section>
+    <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <!-- HTML -->
+      <div class="skill">
+
+        <svg class="icon html" viewBox="0 0 128 128">
+          <path fill="#E44D26" d="M19 0l9 102 36 10 36-10 9-102z"></path>
+          <path fill="#F16529" d="M64 117l29-8 8-90H64z"></path>
+          <path fill="#EBEBEB" d="M64 52H45l-1-12h20V28H32l3 34h29zm0 29l-.1.1-15.8-4.2-1-12H35l2 23 27 7 .1-.1z"></path>
+          <path fill="#fff" d="M64 52v12h17l-1 13-16 4v13l27-7 3-35H64zm0-24v12h31l1-12z"></path>
+        </svg>
+        <span>HTML</span>
+      </div>
+
+      <!-- CSS -->
+      <div class="skill">
+
+        <svg class="icon css" viewBox="0 0 128 128">
+          <path fill="#264de4" d="M19 0l9 102 36 10 36-10 9-102z"></path>
+          <path fill="#2965f1" d="M64 117l29-8 8-90H64z"></path>
+          <path fill="#ebebeb" d="M64 66H45l-1-12h20V42H32l3 34h29zm0 29l-.1.1-15.8-4.2-1-12H35l2 23 27 7 .1-.1z"></path>
+          <path fill="#fff" d="M64 66v12h17l-1 13-16 4v13l27-7 3-35H64zm0-24v12h31l1-12z"></path>
+        </svg>
+        <span>CSS</span>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="skill">
+
+        <svg class="icon js" viewBox="0 0 128 128">
+          <path fill="#f7df1e" d="M1.408 1.408h125.184v125.185H1.408z"></path>
+          <path d="M116.736 95.276c-.917-5.711-4.645-10.509-15.698-15.008-3.822-1.758-8.083-3.022-9.367-5.927-.451-1.693-.513-2.643-.225-3.664.755-3.054 4.482-4.001 7.416-3.143 1.896.632 3.664 2.09 4.75 4.418 5.043-3.264 5.041-3.263 8.557-5.482-1.305-2.016-1.961-2.943-2.772-3.82-2.983-3.34-7.086-5.074-13.594-4.962l-3.391.436c-3.246.812-6.343 2.507-8.148 4.799-5.434 6.188-3.889 16.99 2.722 21.442 6.502 4.867 16.07 5.956 17.302 10.526 1.198 5.993-4.416 7.928-10.01 7.252-4.15-.86-6.445-2.979-8.936-6.799-4.586 2.648-4.586 2.648-9.276 5.338 1.11 2.423 2.287 3.525 4.145 5.65 8.804 8.91 30.829 8.466 34.791-5.012.157-.468 1.198-3.477.364-8.084zM68.001 38.34h-11.5l-.048 29.612c0 6.317.333 12.096-.71 13.856-1.71 3.549-6.133 3.105-8.138 2.425-2.048-.999-3.09-2.414-4.297-4.419-.333-.585-.583-1.043-.667-1.083l-9.338 5.729c1.555 3.198 3.846 5.977 6.801 7.773 4.398 2.663 10.297 3.465 16.52 2.047 4.033-1.188 7.523-3.644 9.34-7.388 2.642-4.869 2.081-10.771 2.056-17.346.06-10.657.001-21.319.001-31.207z"></path>
+        </svg>
+        <span>JavaScript</span>
+      </div>
+
+      <!-- PHP -->
+      <div class="skill">
+
+        <svg class="icon php" viewBox="0 0 128 128">
+          <ellipse fill="#8892BF" cx="64" cy="64" rx="64" ry="40"></ellipse>
+          <path fill="#fff" d="M25 64c0-12 7-20 18-20h8l-4 20h4l4-20h14c11 0 18 8 18 20s-7 20-18 20h-8l4-20h-4l-4 20H43c-11 0-18-8-18-20zm54 0c0-12 7-20 18-20h8l-4 20h4l4-20h14c11 0 18 8 18 20s-7 20-18 20h-8l4-20h-4l-4 20H79c-11 0-18-8-18-20z"></path>
+        </svg>
+        <span>PHP</span>
+      </div>
+
+      <!-- GitHub -->
+      <div class="skill">
+
+        <svg class="icon github" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="12" fill="#181717"/>
+          <path fill="#fff" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.48 2.87 8.28 6.84 9.63.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.1-1.5-1.1-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85.004 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .26.18.57.69.48A10.01 10.01 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+        </svg>
+        <span>GitHub</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <article class="project">
+        <img src="pic/demo1.jpg" alt="Preview POS Web App">
+        <h3>POS Web App</h3>
+  <p class="project-desc">Aplikasi kasir sederhana dengan laporan penjualan.</p>
+        <a href="https://github.com/NgrAnanta/rdical" target="_blank" class="btn">View on GitHub</a>
+      </article>
+
+      <article class="project">
+        <img src="pic/demo2.jpg" alt="Preview Aplikasi Kasir">
+        <h3>Aplikasi Kasir</h3>
+  <p class="project-desc">Sistem kasir lengkap, kode sumber ada di GitHub.</p>
+        <a href="https://github.com/NgrAnanta/kasir" target="_blank" class="btn">View on GitHub</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>Elementary School:</strong> SDN 12 SESETAN</li>
+      <li><strong>Junior High School:</strong> SMPK 1 Harapan</li>
+      <li><strong>Senior High School:</strong> SMK 1 Harapan</li>
+      <li><strong>University:</strong> INSTITUT BISNIS DAN TEKNOLOGI INDONESIA (INSTIKI)</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+<!-- Contact -->
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Ingin berkolaborasi atau sekadar ngobrol? Silakan hubungi saya:</p>
+
+  <ul class="contact-list">
+    <li>
+      <a class="contact-link" href="mailto:anantamandala039@gmail.com" aria-label="Email Ananta" data-tooltip="Kirim Email">
+        <!-- Email Icon -->
+        <svg class="icon email" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gradEmail" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#06b6d4"/>
+              <stop offset="100%" stop-color="#3b82f6"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="4" width="20" height="16" rx="3" ry="3" fill="url(#gradEmail)" />
+          <polyline points="3,6 12,13 21,6" fill="none" stroke="#fff" stroke-width="2" />
+        </svg>
+        <span class="contact-text">anantamandala039@gmail.com</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="contact-link" href="https://wa.me/082247846403" target="_blank" rel="noopener" aria-label="WhatsApp Ananta" data-tooltip="Chat via WhatsApp">
+        <!-- WhatsApp Icon -->
+        <svg class="icon whatsapp" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gradWa" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#25D366"/>
+              <stop offset="100%" stop-color="#128C7E"/>
+            </linearGradient>
+          </defs>
+          <path d="M21 12.05A9 9 0 1 0 11.95 22L7 21l1.05-4.95A9 9 0 0 0 21 12.05z" fill="url(#gradWa)" />
+          <path d="M17.2 14.2c-.3.8-1.6 1.6-2.1 1.7-.6.1-1.1.2-2 .1-.9-.1-1.7-.3-3.2-1.2-1.4-.9-2.4-2.2-2.6-3.4-.2-1.2.2-1.5.4-1.7.3-.2.6-.3.9-.1.2.1.6.4 1 .8.3.4.4.6.7.9.3.3.6.4.9.2.3-.1.9-.3 1.3-.5.4-.2.6-.2.9-.1.3.1.6.2 1 .6.4.4.6.8.7 1.1.1.3.1.6-.1.8z" fill="#fff"/>
+        </svg>
+        <span class="contact-text">+62 822-4784-6403</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="contact-link" href="https://instagram.com/anantakusuma96" target="_blank" rel="noopener" aria-label="Instagram Ananta" data-tooltip="Lihat Instagram">
+        <!-- Instagram Icon -->
+        <svg class="icon instagram" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="gradIg" cx="30%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#feda75"/>
+              <stop offset="40%" stop-color="#fa7e1e"/>
+              <stop offset="70%" stop-color="#d62976"/>
+              <stop offset="85%" stop-color="#962fbf"/>
+              <stop offset="100%" stop-color="#4f5bd5"/>
+            </radialGradient>
+          </defs>
+          <rect x="3" y="3" width="18" height="18" rx="5" ry="5" fill="url(#gradIg)" />
+          <circle cx="12" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="2"/>
+          <circle cx="17" cy="7" r="1.3" fill="#fff"/>
+        </svg>
+        <span class="contact-text">@anantakusuma96</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Ananta Kusuma. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll Spy Script -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 60;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
